@@ -19,7 +19,6 @@ main() =>
 You can also import specific members of a library only.
 
 ```
-
 import [morph] of <func>
 
 main() => print(morph((n) => n * 2)(3))
